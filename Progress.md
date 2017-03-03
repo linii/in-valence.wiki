@@ -3,6 +3,7 @@ Semi-weekly progress screenshots.
 ### 3/02/17 - v0.1.3 
 
 Added ability to linearly combine different options. This one is a combination of the Exponential & Perlin noise methods. 
+Added several different masks. This one is a circular mask using a quadratic relation. 
 
 ![](https://github.com/linii/in-valence/blob/master/Wiki/3.02.0.png)
 
