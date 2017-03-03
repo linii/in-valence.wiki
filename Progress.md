@@ -1,5 +1,21 @@
 Semi-weekly progress screenshots. 
 
+### 3/02/17 - v0.1.3 
+
+Added ability to linearly combine different options. This one is a combination of the Exponential & Perlin noise methods. 
+
+![](https://github.com/linii/in-valence/blob/master/Wiki/3.02.0.png)
+
+### 3/01/17 - v0.1.2 
+
+Found some interesting materials online! 
+
+![](https://github.com/linii/in-valence/blob/master/Wiki/3.01.0.png)
+
+![](https://github.com/linii/in-valence/blob/master/Wiki/3.01.1.png)
+
+![](https://github.com/linii/in-valence/blob/master/Wiki/3.01.2.png)
+
 ### 2/28/17 - v0.1.1
 
 ![](https://github.com/linii/in-valence/blob/master/Wiki/2.28.3.png)
